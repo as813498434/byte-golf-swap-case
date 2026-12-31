@@ -1,6 +1,2 @@
-import F from"fs"
-let[n]=F.readdirSync("/input")
-F.writeFileSync("/output/"+n.slice(0,-2)+"out",F.readFileSync("/input/"+n).map(b=>((b|32)-97>>>0<26)?b^32:b))
-
-
-
+import s from"fs"
+let f=s.readdirSync("/input")[0];s.writeFileSync("/output/"+f.slice(0,-2)+"out",s.readFileSync("/input/"+f).map(c=>c^32*((c|32)-97>>>0<26)))
